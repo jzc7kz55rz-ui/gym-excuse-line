@@ -11,6 +11,9 @@ LINE = "I can't go to the gym today — my muscles filed a restraining order aft
 LIMIT = 200
 
 
+# Gate check lives here: the line must fit 1..LIMIT characters.
+
+
 def entry_text() -> str:
     text = LINE.strip()
     assert 1 <= len(text) <= LIMIT, "entry must fit the gate"
